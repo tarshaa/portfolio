@@ -19,7 +19,7 @@ jobs:
         uses: actions/checkout@v4
         with:
           repository: tarshaa/work-website
-          ref: 4e62c9e930d203a246351dcd6d5698bc1ada605c
+          ref: 29fd878e85d1cb19720b6ab3f904886c383d4705
           path: approved
           persist-credentials: false
       - uses: actions/configure-pages@v5
